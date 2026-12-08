@@ -15,3 +15,9 @@ Use an immutable release commit or tag, not a mutable branch URL, in application
 City inspection update: 41 Chinese character bodies include inspection:spear, converted
 from the native male/female spear_stand_city02.ban idle. Existing combat clips remain.
 All 41 updated models passed Khronos and Silkryx validation. No geometry was scaled.
+
+Inventory pose update: 99 bodies now use the BSR animation-group state 0 mapping,
+with native default-state inheritance. poseSources records the exact BAN paths.
+The web renderer samples once and assembles a static outfit; it does not play clips.
+One malformed custom BSR (chinaman_necromancer) retains its previous asset.
+All 99 updates passed Khronos and Silkryx validators.
