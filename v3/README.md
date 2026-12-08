@@ -11,4 +11,7 @@ their GLB paths are deliberately absent. Clients must fall back to available arm
 Native particles and unsupported custom sockets are not a claim of full game-engine emulation.
 
 This catalogue lives alongside the original v2 assets. No v2 path or tag was changed.
-Use the release tag v3-characters-20261208, not a mutable branch URL, in applications.
+Use an immutable release commit or tag, not a mutable branch URL, in applications.
+City inspection update: 41 Chinese character bodies include inspection:spear, converted
+from the native male/female spear_stand_city02.ban idle. Existing combat clips remain.
+All 41 updated models passed Khronos and Silkryx validation. No geometry was scaled.
