@@ -22,3 +22,7 @@ Scene extras map weapon groups to shared poses; poseSources records native BANs.
 The renderer assembles a rigid static outfit and does not run an animation clock.
 All 99 updates passed Khronos and runtime validation and byte-identical re-export.
 One malformed custom BSR (chinaman_necromancer) retains its previous asset.
+
+Item effects and motions (22 December 2026): effects/ holds the shared item glow textures and
+particle effects converted to plain JSON/PNG; motions/ holds animation-only GLBs (walk, run, battle,
+attack, sit, greet) per body and weapon family. Every file is named by its own SHA-256.
